@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+body {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+
+}
+
+header {
+    text-align: center;
+    color: rgb(232, 229, 229);
+    background-color: grey;
+    margin-top: 50px;
+    margin-bottom: 20px;
+
+}
+
+p {
+    font-size: small;
+    font-weight: lighter;
+}
+
+h2 {
+    font-weight: 600;
+
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding-left: 30px;
+    gap: 15px;
+
+
+}
+
+.grid-container div {
+    padding: 20px;
+    text-align: center;
+}
+
+
+img {
+    height: 300px;
+    width: auto;
+
+}
+
+.comic {
+    background-color: grey
+}
+
+.titulo {
+    color: rgb(16, 16, 183);
+    font-size: larger;
+    font-weight: bold;
+}
+
+.autor {
+    font-size: small;
+    font-weight: 600;
+}
